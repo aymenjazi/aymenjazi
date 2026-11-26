@@ -16,7 +16,7 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
 ![XML](https://img.shields.io/badge/XML-005FAD?style=for-the-badge\&logo=xml\&logoColor=white)
 ![DTD](https://img.shields.io/badge/DTD-6C3483?style=for-the-badge\&logo=xml\&logoColor=white)
-
+![VHDL](https://img.shields.io/badge/VHDL-00599C.svg?style=for-the-badge&logo=microchip&logoColor=white)
 ### 🌐 Web Development &⚙️Backend Frameworks
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge\&logo=angular\&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)
